@@ -1,6 +1,9 @@
 pip install uv
+
 uv init .   
+
 Uv add fastmcp
+
 Fastmcp version
 
 # to test server at mcp inspector
